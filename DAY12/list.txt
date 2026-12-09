@@ -1,0 +1,8 @@
+characterstics of the list:
+----------------------------
+
+*list ordered collection
+*list is mutable
+*list elements can acess through the indexing 
+*list supports slicing
+*list is hetrogeneous data type
